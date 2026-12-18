@@ -120,7 +120,7 @@ h2:after{content:"";display:block;width:56px;height:12px;margin:0.75rem auto 0;b
 .card h3 .tl:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
 .card .rt{display:flex;align-items:center;gap:.5rem;font-size:.85rem;color:var(--muted)}.card .rt i{font-style:normal}
 .card .foot{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:auto;padding-top:.75rem}
-.card .price{font:600 1.35rem var(--serif);color:var(--terra);margin:0}.cta.sm{min-height:44px;padding:.5rem 1.25rem;margin:0}
+.card .price{font:600 1.25rem var(--sans);color:var(--terra);margin:0;font-variant-numeric:lining-nums tabular-nums}.cta.sm{min-height:44px;padding:.5rem 1.25rem;margin:0}
 
 /* Cœur favori */
 .heart{display:inline-flex;align-items:center;gap:.4rem;position:relative;min-width:44px;min-height:44px;border:0;border-radius:99px;background:rgba(255,255,255,.92);color:var(--terra);justify-content:center;transition:transform .2s var(--ease);padding:0}
@@ -164,7 +164,7 @@ h2:after{content:"";display:block;width:56px;height:12px;margin:0.75rem auto 0;b
 .pm-info{display:flex;flex-direction:column;gap:.75rem;min-width:0}
 .cat{color:var(--muted);font-size:.85rem}.pm-info h2{font-size:clamp(2.2rem,5vw,3.2rem)}
 .rrow{display:flex;align-items:center;gap:.6rem;color:var(--muted);font-size:.9rem;text-decoration:none}.rrow:hover span{text-decoration:underline}
-.pprice{font:600 2rem var(--serif);color:var(--terra)}.pstory{color:var(--muted)}
+.pprice{font:600 1.6rem var(--sans);color:var(--terra);font-variant-numeric:lining-nums tabular-nums}.pstory{color:var(--muted)}
 .eta{display:flex;gap:.75rem;padding:1rem;border-radius:14px;background:#fff;border:1px solid #e3d3bf}.eta>svg{flex:none;width:28px;height:28px;fill:none;stroke:var(--blue);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
 .eta b{display:block;color:var(--brown);font-size:.95rem;text-transform:none}.eta small{display:block;color:var(--muted);font-size:.78rem;margin:.2rem 0 .6rem}
 .eta.c{margin:1rem 0 0;background:rgba(255,255,255,.65)}
